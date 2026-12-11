@@ -1,7 +1,12 @@
-# teste com git no linux
- git ja colocou liberado com outro forque para unbutu
- fazer programa com vario forkes
- levando a inicio e junção das aulas gustavo guanabara
- semepre comentar no readme  .
- estoucolando uma novo sistema no programa 
- e smerpre comentado no readme  
+# Teste com Git no Linux
+
+Script em Bash que testa o Git no Linux com segurança: cria um
+repositório numa pasta temporária, faz dois commits de teste, mostra
+`git status` e `git log`, confere o resultado (autoteste) e apaga a
+pasta temporária no final. Não mexe em nenhum repositório seu.
+
+## Como rodar
+
+```bash
+bash teste_git_linux.sh
+```
